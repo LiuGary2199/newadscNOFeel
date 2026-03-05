@@ -1,0 +1,91 @@
+{
+  "ConfigInfo": [
+    {
+      "Key": "\u672C\u914D\u7F6E\u6587\u4EF6\u8BF4\u660E"
+    },
+    {
+      "Key": "FactIndus",
+      "Value": "UIPanel\\FactIndus"
+    },
+    {
+      "Key": "WallWheelOxIndus",
+      "Value": "UIPanel\\WallWheelOxIndus"
+    },
+    {
+      "Key": "FactPantIndus",
+      "Value": "UIPanel\\FactPantIndus"
+    },
+    {
+      "Key": "MudPageEnrichIndus",
+      "Value": "UIPanel\\MudPageEnrichIndus"
+    },
+    {
+      "Key": "MudOverseeIndus",
+      "Value": "UIPanel\\MudOverseeIndus"
+    },
+    {
+      "Key": "GreetWheelOxIndus",
+      "Value": "UIPanel\\GreetWheelOxIndus"
+    },
+    {
+      "Key": "OverseeIndus",
+      "Value": "UIPanel\\OverseeIndus"
+    },
+    {
+      "Key": "Oasis",
+      "Value": "UIPanel\\Oasis"
+    },
+    {
+      "Key": "WheelStamfordIndus",
+      "Value": "UIPanel\\WheelStamfordIndus"
+    },
+    {
+      "Key": "HerdIfIndus",
+      "Value": "UIPanel\\HerdIfIndus"
+    },
+    {
+      "Key": "PageSellIndus",
+      "Value": "UIPanel\\PageSellIndus"
+    },
+    {
+      "Key": "PageEnrichIndus",
+      "Value": "UIPanel\\PageEnrichIndus"
+    },
+    {
+      "Key": "AnimalMountGoodsIndus",
+      "Value": "UIPanel\\AnimalMountGoodsIndus"
+    },
+    {
+      "Key": "GinCatGoodsIndus",
+      "Value": "UIPanel\\GinCatGoodsIndus"
+    },
+    {
+      "Key": "DirectCatGoodsIndus",
+      "Value": "UIPanel\\DirectCatGoodsIndus"
+    },
+    {
+      "Key": "CalciumGarbIndus",
+      "Value": "UIPanel\\CalciumGarbIndus"
+    },
+    {
+      "Key": "StintIndus",
+      "Value": "UIPanel\\StintIndus"
+    },
+    {
+      "Key": "MyTrafficPainIndus",
+      "Value": "UIPanel\\Test\\MyTrafficPainIndus"
+    },
+    {
+      "Key": "PhylumPainIndus",
+      "Value": "UIPanel\\Test\\PhylumPainIndus"
+    },
+    {
+      "Key": "FolkBusIndus",
+      "Value": "UIPanel\\FolkBusIndus"
+    },
+    {
+      "Key": "CashOutPanel",
+      "Value": "UIPanel\\FolkBusIndus"
+    }
+  ]
+}
