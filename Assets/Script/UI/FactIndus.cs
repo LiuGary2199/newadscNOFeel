@@ -1,4 +1,4 @@
-﻿// Project: Plinko
+// Project: Plinko
 // FileName: FactIndus.cs
 // Author: AX
 // CreateDate: 20230504
@@ -246,7 +246,13 @@ public class FactIndus : DietUIMovie
         SizeYarn();
     }
 
-
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.T))
+        {
+            UITraffic.UseCustomer().LaneUIMovie(nameof(StintIndus));
+        }
+    }
     public override void Display()
     {
         base.Display();
